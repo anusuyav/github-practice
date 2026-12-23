@@ -1,0 +1,40 @@
+
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4ff;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Main heading */
+h1 {
+    color: #6c3ce9;
+    font-size: 40px;
+}
+
+/* Subheading */
+h2 {
+    color: #333333;
+}
+
+/* Paragraph */
+p {
+    color: #555555;
+    font-size: 18px;
+}
+
+/* Button styling */
+button {
+    background-color: #6c3ce9;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #4921a8;
+}
